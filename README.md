@@ -13,18 +13,6 @@
 
 <br/>
 
-<a href="https://pavithra-portfolio-sage.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="mailto:pavithrasureshkumar@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/Pavithraaaaaaaaa">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
 <img src="https://komarev.com/ghpvc/?username=Pavithraaaaaaaaa&label=Profile%20Views&color=F75C7E&style=flat-square"/>
 
 </div>
