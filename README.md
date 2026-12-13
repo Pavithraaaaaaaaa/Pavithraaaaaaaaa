@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://user-images.githubusercontent.com/3369400/133268513-5bfe2f93-4402-42c9-a403-81c9e86934b6.jpeg" width="100%"/>
+<img src="https://blog.github.com/wp-content/uploads/2021/01/106011272-99799e00-60ba-11eb-8c47-b636c1619353.jpg" width="100%"/>
 
 # Hi 👋 I'm Pavithra S
 
