@@ -362,8 +362,6 @@ Generative AI · RAG · Agentic AI
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pavithraaaaaaaaa&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" width="60%"/>
-
 </div>
 
 ---
@@ -372,7 +370,7 @@ Generative AI · RAG · Agentic AI
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pavithraaaaaaaaa&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Pavithraaaaaaaaa&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 
 </div>
 
