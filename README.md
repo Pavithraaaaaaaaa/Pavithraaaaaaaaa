@@ -41,20 +41,6 @@
 
 ---
 
-## 💼 Professional Experience
-
-### Data Analytic Trainee | Techvolt Software
-
-📍 Coimbatore, India | June 2024
-
-- Engineered and optimized customer segmentation models, improving prediction accuracy by **23%** through hyperparameter tuning and ensemble techniques.
-- Automated end-to-end data preprocessing workflows, reducing data cleaning time by **35%**.
-- Applied advanced feature engineering techniques, including polynomial features, target encoding and interaction terms, improving model performance by **18%**.
-- Collaborated with a cross-functional team of **5 members** across engineering, product and business teams.
-- Delivered analytics solutions within sprint deadlines while supporting data-driven business decisions.
-
----
-
 ## 🛠️ Technical Skills
 
 ### 💻 Programming Languages
@@ -258,78 +244,6 @@
 <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
 <img src="https://img.shields.io/badge/Version_Control-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 </p>
-
----
-
-## 🚀 Featured Projects
-
-### 📄 TextLens — Agentic Document Intelligence & Workflow Platform
-
-**August 2026 – October 2026**
-
-An end-to-end AI-powered document intelligence platform combining hybrid OCR, Retrieval-Augmented Generation and secure agentic workflows.
-
-#### Key Capabilities
-
-- Multi-format PDF and image ingestion with signature-based file validation.
-- Asynchronous document processing using Celery and Redis.
-- Real-time processing updates through Server-Sent Events.
-- Hybrid OCR pipeline combining PyMuPDF, Tesseract OCR and OpenCV.
-- Schema-guided LLM extraction across **8 document domains**, including finance, healthcare and legal.
-- Hybrid RAG combining vector similarity search and PostgreSQL full-text search.
-- Voyage AI embeddings with pgvector-based storage.
-- Reciprocal Rank Fusion and TF-IDF fallback retrieval.
-- Document-grounded conversational AI.
-- ReAct-style domain agents with reviewable execution plans.
-- Human-in-the-loop approval for write operations.
-- Signed approval tokens, MCP tool allowlisting and AES-GCM encrypted credentials.
-- Structured data export in JSON, CSV and Excel formats.
-
-**Technology Stack**
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,fastapi,react,postgres,redis,docker,opencv"/>
-</p>
-
-`Celery` · `Tesseract OCR` · `PyMuPDF` · `pgvector` · `Voyage AI` · `Hybrid RAG` · `MCP` · `SSE`
-
----
-
-### 🎓 Mentora — AI-Driven Personalized Learning Platform
-
-**March 2025 – April 2025**
-
-An intelligent education platform integrating AI-powered learning assistants, personalized recommendations and educator analytics.
-
-#### Key Capabilities
-
-- Intelligent conversational chatbot for student assistance.
-- AI-powered content extraction and processing.
-- Multi-PDF document assistant.
-- Smart notes generation.
-- Hybrid Neural Collaborative Filtering recommendation engine.
-- Content-based and user interaction-driven personalization.
-- Real-time educator analytics dashboard.
-- Personalized learning pathways and student progress tracking.
-- Graph-based peer matching and community recommendations.
-
-#### Projected Impact
-
-| Metric | Projected Improvement |
-|:---|---:|
-| Student query resolution time | 60% reduction |
-| Content processing overhead | 40% reduction |
-| Relevant course discovery | 30% improvement |
-| Personalization accuracy | 35% improvement |
-| Student engagement | 20% improvement |
-
-**Technology Stack**
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,pytorch,flask"/>
-</p>
-
-`LangChain` · `Streamlit` · `NLP` · `RAG` · `Neural Collaborative Filtering` · `Recommendation Systems`
 
 ---
 
